@@ -1,0 +1,13 @@
+class InvalidAgeException extends Exception {
+    InvalidAgeException(String msg){ super(msg); }
+}
+class Test {
+    public static void main(String[] args) {
+        try {
+            int age = 15;
+            if(age < 18)
+                throw new InvalidAgeException("Not Eligible");
+        } catch (InvalidAgeException e) {
+            System.out.println(e.getMessage());
+        }
+    }
